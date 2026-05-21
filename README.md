@@ -1,28 +1,26 @@
 # Olá, eu sou Naian Ferreira 👋
 
-Sou Analista de Suporte de TI, com experiência em suporte técnico, infraestrutura, redes e sistemas hospitalares.
+[![GitHub](https://img.shields.io/badge/GitHub-Naian1-00ff88?style=for-the-badge&logo=github)](https://github.com/Naian1)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Naian%20Ferreira-00d4ff?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/naian-ferreira-222952172/)
 
-Atualmente atuo com:
+Analista de Suporte de TI com experiência em infraestrutura, redes e sistemas hospitalares.
 
+## Atualmente atuo com:
 - Suporte técnico corporativo
-- Infraestrutura de TI
 - Active Directory
-- Redes e conectividade
+- Redes e infraestrutura
 - GLPI
 - Troubleshooting
 - Telefonia IP
 - Inventário de TI
-- Suporte a sistemas hospitalares
 
-Também estou estudando e evoluindo nas áreas de:
-
+## Também estudo:
 - Desenvolvimento Full Stack
 - Automação
 - Segurança da Informação
 - Infraestrutura de Redes
 
 ## Tecnologias e interesses
-
 - HTML
 - CSS
 - JavaScript
@@ -30,11 +28,5 @@ Também estou estudando e evoluindo nas áreas de:
 - Banco de Dados
 - Supabase
 - Git/GitHub
-- Redes
-- Segurança da Informação
-
-## Objetivo
-
-Unir experiência prática em suporte e infraestrutura com desenvolvimento de sistemas, automação e segurança da informação.
 
 📍 Guarulhos/SP
