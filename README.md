@@ -1,16 +1,40 @@
-## Hi there 👋
+# Olá, eu sou Naian Ferreira 👋
 
-<!--
-**Naian1/Naian1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou Analista de Suporte de TI, com experiência em suporte técnico, infraestrutura, redes e sistemas hospitalares.
 
-Here are some ideas to get you started:
+Atualmente atuo com:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Suporte técnico corporativo
+- Infraestrutura de TI
+- Active Directory
+- Redes e conectividade
+- GLPI
+- Troubleshooting
+- Telefonia IP
+- Inventário de TI
+- Suporte a sistemas hospitalares
+
+Também estou estudando e evoluindo nas áreas de:
+
+- Desenvolvimento Full Stack
+- Automação
+- Segurança da Informação
+- Infraestrutura de Redes
+
+## Tecnologias e interesses
+
+- HTML
+- CSS
+- JavaScript
+- Python
+- Banco de Dados
+- Supabase
+- Git/GitHub
+- Redes
+- Segurança da Informação
+
+## Objetivo
+
+Unir experiência prática em suporte e infraestrutura com desenvolvimento de sistemas, automação e segurança da informação.
+
+📍 Guarulhos/SP
