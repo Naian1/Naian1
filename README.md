@@ -6,7 +6,7 @@
 Analista de Suporte de TI com experiência em infraestrutura, redes e sistemas hospitalares.
 
 ## Atualmente atuo com:
-- Suporte técnico corporativo
+- Suporte técnico
 - Active Directory
 - Redes e infraestrutura
 - GLPI
